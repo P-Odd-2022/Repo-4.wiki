@@ -21,4 +21,7 @@ Basketball arcade is a simple game machine which works on simple mechanism of ca
 |5.    |Thread net                |![](https://rukminim1.flixcart.com/image/416/416/net/h/2/a/fub315bbm-futaba-3mm-thread-rim-mesh-original-imaeh7raqacvtfem.jpeg?q=70)
 |6.    |Glue gun and Glue sticks  |![](https://5.imimg.com/data5/ZC/VB/IN/SELLER-21376901/20-watt-hot-melt-glue-gun-with-glue-sticks-7mm-red-color--500x500.jpg)
 |7.    |Color chart paper         |![](https://m.media-amazon.com/images/I/41QcIq80RVL.jpg)
+|8.    |Ping pong ball            |![](https://m.media-amazon.com/images/I/41b333mGmcL._SY355_.jpg)
+|9.    |Cardboard box             |![](https://m.media-amazon.com/images/I/31D2hTX7j4L.jpg)
+|10.   |Arduino                   |![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
 
