@@ -1,5 +1,5 @@
 # Quetions And Answers:-
-                                                               Table 1:Questons And Answers
+                                                               
 |Sl.No|Questions|Answer|Objective/Function/Constraint|
 |-----|---------|------|-----------------------------|
 |1.|Is score displayed for every basket?|Yes, the score and the time stamps are displayed for every basket.|Function|
@@ -33,7 +33,7 @@
 |15.|What would be the cost for one play?|The cost for one play would be 20 rupees.|Constraint|
 |||||
 # Basic Survey And Requirements:-
-                                                               Table 2:Observation from literature and market survey
+                                                               
 |Sl.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |1.|Cost|The machine should be produced within 5000 rupees.|
@@ -44,7 +44,7 @@
 # Problem Definition 1.1:-
 Building a  smart basket ball arcade gaming machine for a shopping mall in Hubballi which works for 8 hours, cost 5000 rupees and require Aurdino, IR Sensor, Micro servo, Jumper cables etc.
 # Identify The Client's Objectives:-
-                                                               Table 3:Client's Objectives
+                                                              
 |Sl.No|Objectives|
 |-----|----------|
 |1.|The machine should work with both electricity and battery.|
@@ -61,7 +61,7 @@ Building a  smart basket ball arcade gaming machine for a shopping mall in Hubba
 |||
 |7.|It must be profitable for both user and the owner.|
 # Identifying The Constraints:-
-                                                               Table 4: Constraints
+                                                              
 |Sl.No|Constraints|
 |-----|-----------|
 |1.|Only one player can paly at a time.|
@@ -81,7 +81,7 @@ Building a  smart basket ball arcade gaming machine for a shopping mall in Hubba
 # Problem Definition 1.2:- 
 Building an uniplayer smart basketball arcade game machine for a mall in Hubballi which works for 8 hours with dimensions 60cm*30cm  recommended for age group 8 years and above with descent colour, texture, design and attractive which relives stress of the player and entertain him. The basket nearer must give 10 points one at middle must give 20 points nad the one far must give 40 points. The difficulty level of the game must vary from easy to difficult and be profitable to both owner and user . The machine should be built within 5000 rupees using Aurdino, IR Sensor, Jumper cables etc.
 # Establishing The Functions:-
-                                                               Table 5: Functions
+                                                               
 |Sl.No|Functions|
 |-----|---------|
 |1.|Display the score and time stamp after every basket.|
