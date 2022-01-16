@@ -43,7 +43,7 @@
 |3.|Materials to be used|Arduino, IR Sensor, Micro servo and its accessories, Thick Cardboard, Colour chart paper, Polysterene cups, Glue gun and glue sticks, Jumper cables.|
 # Problem Definition 1.1:-
 Building a  smart basket ball arcade gaming machine for a shopping mall in Hubballi which works for 8 hours, cost 5000 rupees and require Aurdino, IR Sensor, Micro servo, Jumper cables etc.
-# Identify The Client's Objectives:-
+# Identifying The Client's Objectives:-
                                                               
 |Sl.No|Objectives|
 |-----|----------|
