@@ -95,7 +95,7 @@ Building an uniplayer smart basketball arcade game machine for a mall in Hubball
 |5.|The message YOU WIN must display after the winner.|
 |||
 # Problem Definition 1.3:-
-Design an uniplayer smart basket ball arcade gamimg machine which works for 8 hours with dimension 60cm*30cm recommended for the age group above 8 years with descent colour, texture, design and relives stress of the player entertaining him. The game must start with satrt and end message displaying the duration of the game play. The basket nearer would give 10 points one at middle rewards 20 pints the one at last rewards 40 points and the scores must be displayed after each and every basket. The YOU WIN message must pop up after the winner.The machine must run both on electricity and battery. The machine must be designed within the cost of 5000 rupees and be profitable to both user and owner.
+Design an uniplayer smart basket ball arcade gamimg machine which works for 8 hours with dimension 60cm*30cm recommended for the age group above 8 years with descent colour, texture, design and relives stress of the player entertaining him. The game must start with start and end message displaying the duration of the game play. The basket nearer would give 10 points one at middle rewards 20 pints the one at last rewards 40 points and the scores must be displayed after each and every basket. After the game the message YOU WIN must pop up after the winner. The machine must run both on electricity and battery. The machine must be designed within the cost of 5000 rupees and be profitable to both user and owner.
 
 
 
