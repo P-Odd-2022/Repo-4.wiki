@@ -3,7 +3,7 @@
 |# User perspective   |# Designer perspective        |
 |---------------------|------------------------------|
 |* Start button       |* Start button                |
-|* Displau time       |* Alert the player            |
+|* Display time       |* Alert the player            |
 |* Launch the ball    |* Launch the ball             |
 |* Display total score|* Blink the light             |
 |* Display winner     |* Collect balls               |
