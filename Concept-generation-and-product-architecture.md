@@ -12,5 +12,4 @@
 |                     |* End the time                |
 |                     |* Display Thank you           |
 ## Function tree
-[https://photos.app.goo.gl/bNNTqjpaC7VvHRja6](https://photos.app.goo.gl/bNNTqjpaC7VvHRja6)
-![](https://photos.app.goo.gl/bNNTqjpaC7VvHRja6)
+![https://photos.app.goo.gl/bNNTqjpaC7VvHRja6](https://photos.app.goo.gl/bNNTqjpaC7VvHRja6)
